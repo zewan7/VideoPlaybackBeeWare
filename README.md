@@ -23,8 +23,8 @@
 
 1. 克隆项目到本地：
    ```bash
-   git clone https://github.com/your-username/PalmVideo.git
-   cd PalmVideo
+   git clone https://github.com/zewan7/VideoPlaybackBeeWare.git
+   cd VideoPlaybackBeeWare
    ```
 
 2. 安装 Briefcase 依赖：
@@ -82,8 +82,8 @@ A modern, lightweight Android video application built entirely in Python using t
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/PalmVideo.git
-   cd PalmVideo
+   git clone https://github.com/zewan7/VideoPlaybackBeeWare.git
+   cd VideoPlaybackBeeWare
    ```
 
 2. Install dependencies:

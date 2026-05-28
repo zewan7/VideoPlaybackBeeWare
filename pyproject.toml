@@ -1,4 +1,4 @@
-﻿# This project was generated with 0.4.2 using template: https://github.com/beeware/briefcase-template @ v0.4.2
+# This project was generated with 0.4.2 using template: https://github.com/beeware/briefcase-template @ v0.4.2
 [tool.briefcase]
 project_name = "Palm Video"
 bundle = "com.example"
@@ -10,7 +10,7 @@ author = "eeffve"
 author_email = "eeffve@gmail.com"
 
 [tool.briefcase.app.palm_video]
-formal_name = "鎺屼笂瑙嗛"
+formal_name = "掌上视频"
 icon = "src/palm_video/resources/palm_video"
 description = "111"
 long_description = """More details about the app should go here.

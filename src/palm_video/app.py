@@ -139,11 +139,22 @@ class DeviceInfoApp(toga.App):
             from android.net import Uri
             from android.os import Environment
             from android.content import Context
+            from android import Manifest
+            from android.content.pm import PackageManager
+            from androidx.core.content import ContextCompat
+            from androidx.core.app import ActivityCompat
             import toga
             import time
             
             # 使用 Toga 获取 Android Activity Context
             activity = toga.App.app._impl.native
+            
+            # 动态请求存储权限 (兼容旧版 Android 和特定机型)
+            if ContextCompat.checkSelfPermission(activity, Manifest.permission.WRITE_EXTERNAL_STORAGE) != PackageManager.PERMISSION_GRANTED:
+                ActivityCompat.requestPermissions(activity, [Manifest.permission.WRITE_EXTERNAL_STORAGE], 1)
+                self.status_label.text = "⚠️ 请在弹出的权限框中允许，然后重新点击保存！"
+                return
+
             download_manager = activity.getSystemService(Context.DOWNLOAD_SERVICE)
             
             # 解析 URL
