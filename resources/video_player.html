@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video Player</title>
+  <style>
+    body { margin: 0; background: #000; display: flex; align-items: center; justify-content: center; height: 100vh; }
+    video { width: 100%; max-height: 100vh; outline: none; }
+  </style>
+</head>
+<body>
+  <video id="player" controls autoplay muted playsinline webkit-playsinline>
+    <source src="" type="video/mp4">
+    您的浏览器不支持视频播放
+  </video>
+
+  <script>
+    // 从 URL 参数获取视频地址
+    const urlParams = new URLSearchParams(window.location.search);
+    const videoUrl = urlParams.get('v');
+    if (videoUrl) {
+      const player = document.getElementById('player');
+      player.src = decodeURIComponent(videoUrl);
+      player.muted = true;
+      player.play().catch(e => console.log('Play failed:', e));
+    }
+  </script>
+</body>
+</html>
